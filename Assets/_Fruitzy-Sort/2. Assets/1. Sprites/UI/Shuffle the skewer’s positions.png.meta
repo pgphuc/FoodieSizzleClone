@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 8ef094a43c0f2454a8ae347f2605b104
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7252322265899555673
+    second: "Shuffle the skewer\u2019s positions_0"
+  - first:
+      213: 4615381947471302546
+    second: "Shuffle the skewer\u2019s positions_1"
+  - first:
+      213: 1861049428900235675
+    second: "Shuffle the skewer\u2019s positions_2"
+  - first:
+      213: 2595648814891090728
+    second: "Shuffle the skewer\u2019s positions_3"
+  - first:
+      213: -6339800652153267414
+    second: "Shuffle the skewer\u2019s positions_4"
+  - first:
+      213: -3896929701705151362
+    second: "Shuffle the skewer\u2019s positions_5"
+  - first:
+      213: -613880204211024445
+    second: "Shuffle the skewer\u2019s positions_6"
+  - first:
+      213: -5920579131424786569
+    second: "Shuffle the skewer\u2019s positions_7"
+  - first:
+      213: 6322123789944645921
+    second: "Shuffle the skewer\u2019s positions_8"
+  - first:
+      213: 3505973037190380864
+    second: "Shuffle the skewer\u2019s positions_9"
+  - first:
+      213: -4835986550411608248
+    second: "Shuffle the skewer\u2019s positions_10"
+  - first:
+      213: -5608888625755866451
+    second: "Shuffle the skewer\u2019s positions_11"
+  - first:
+      213: -594402574988456028
+    second: "Shuffle the skewer\u2019s positions_12"
+  - first:
+      213: 7075881264876797349
+    second: "Shuffle the skewer\u2019s positions_13"
+  - first:
+      213: -2418948699807788226
+    second: "Shuffle the skewer\u2019s positions_14"
+  - first:
+      213: 881404462956334225
+    second: "Shuffle the skewer\u2019s positions_15"
+  - first:
+      213: -3241497553357434614
+    second: "Shuffle the skewer\u2019s positions_16"
+  - first:
+      213: -1359878479423763427
+    second: "Shuffle the skewer\u2019s positions_17"
+  - first:
+      213: -3716258360026971572
+    second: "Shuffle the skewer\u2019s positions_18"
+  - first:
+      213: 1978052528411275148
+    second: "Shuffle the skewer\u2019s positions_19"
+  - first:
+      213: -2252300756660179335
+    second: "Shuffle the skewer\u2019s positions_20"
+  - first:
+      213: 4794163613707999406
+    second: "Shuffle the skewer\u2019s positions_21"
+  - first:
+      213: -2405505000795331993
+    second: "Shuffle the skewer\u2019s positions_22"
+  - first:
+      213: 6904926475363470709
+    second: "Shuffle the skewer\u2019s positions_23"
+  - first:
+      213: -7384243304374265407
+    second: "Shuffle the skewer\u2019s positions_24"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b59972dac65a460800000000000000
+      internalID: 7252322265899555673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_1"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 21
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f07c98d612d0040800000000000000
+      internalID: 4615381947471302546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_2"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 22
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99ca076896c3d910800000000000000
+      internalID: 1861049428900235675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_3"
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 21
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8234f3548d8950420800000000000000
+      internalID: 2595648814891090728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_4"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 21
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b5d9585e08408a0800000000000000
+      internalID: -6339800652153267414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_5"
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 22
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c023745135be9c0800000000000000
+      internalID: -3896929701705151362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_6"
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 21
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd8b5de43f0b77f0800000000000000
+      internalID: -613880204211024445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_7"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 21
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777b5d606a0e5dda0800000000000000
+      internalID: -5920579131424786569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_8"
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 22
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12962b54712bcb750800000000000000
+      internalID: 6322123789944645921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_9"
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 22
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d74d1e6e7b7a030800000000000000
+      internalID: 3505973037190380864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_10"
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 21
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f3624cadf13ecb0800000000000000
+      internalID: -4835986550411608248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_11"
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 22
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daab71513893922b0800000000000000
+      internalID: -5608888625755866451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_12"
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 21
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af4c30e10240c7f0800000000000000
+      internalID: -594402574988456028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_13"
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 22
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adb2d15584923260800000000000000
+      internalID: 7075881264876797349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_14"
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 22
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33501249fa2e6ed0800000000000000
+      internalID: -2418948699807788226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_15"
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 17
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cc4fd60b06b3c00800000000000000
+      internalID: 881404462956334225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_16"
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 22
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0115df3623e303d0800000000000000
+      internalID: -3241497553357434614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_17"
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c8f385abdb02de0800000000000000
+      internalID: -1359878479423763427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_18"
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 21
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42440d06b23d6cc0800000000000000
+      internalID: -3716258360026971572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_19"
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 22
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f640f5b44737b10800000000000000
+      internalID: 1978052528411275148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_20"
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 40
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e2def15683eb0e0800000000000000
+      internalID: -2252300756660179335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_21"
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 21
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea81b26f76a488240800000000000000
+      internalID: 4794163613707999406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_22"
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 22
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7622b2a52fded9ed0800000000000000
+      internalID: -2405505000795331993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_23"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 22
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dca34ab0a33df50800000000000000
+      internalID: 6904926475363470709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Shuffle the skewer\u2019s positions_24"
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 22
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c917bb86d5e58990800000000000000
+      internalID: -7384243304374265407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Shuffle the skewer\u2019s positions_0": 7252322265899555673
+      "Shuffle the skewer\u2019s positions_1": 4615381947471302546
+      "Shuffle the skewer\u2019s positions_10": -4835986550411608248
+      "Shuffle the skewer\u2019s positions_11": -5608888625755866451
+      "Shuffle the skewer\u2019s positions_12": -594402574988456028
+      "Shuffle the skewer\u2019s positions_13": 7075881264876797349
+      "Shuffle the skewer\u2019s positions_14": -2418948699807788226
+      "Shuffle the skewer\u2019s positions_15": 881404462956334225
+      "Shuffle the skewer\u2019s positions_16": -3241497553357434614
+      "Shuffle the skewer\u2019s positions_17": -1359878479423763427
+      "Shuffle the skewer\u2019s positions_18": -3716258360026971572
+      "Shuffle the skewer\u2019s positions_19": 1978052528411275148
+      "Shuffle the skewer\u2019s positions_2": 1861049428900235675
+      "Shuffle the skewer\u2019s positions_20": -2252300756660179335
+      "Shuffle the skewer\u2019s positions_21": 4794163613707999406
+      "Shuffle the skewer\u2019s positions_22": -2405505000795331993
+      "Shuffle the skewer\u2019s positions_23": 6904926475363470709
+      "Shuffle the skewer\u2019s positions_24": -7384243304374265407
+      "Shuffle the skewer\u2019s positions_3": 2595648814891090728
+      "Shuffle the skewer\u2019s positions_4": -6339800652153267414
+      "Shuffle the skewer\u2019s positions_5": -3896929701705151362
+      "Shuffle the skewer\u2019s positions_6": -613880204211024445
+      "Shuffle the skewer\u2019s positions_7": -5920579131424786569
+      "Shuffle the skewer\u2019s positions_8": 6322123789944645921
+      "Shuffle the skewer\u2019s positions_9": 3505973037190380864
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d712d114706863649a2d99919183ad12, type: 3}
+  m_Name: TraySpriteSO
+  m_EditorClassIdentifier: Assembly-CSharp::TraySpriteSO
+  normal: {fileID: 6022054039049829646, guid: edf40fa7b9279834fb08969e34b76c75, type: 3}
+  adTray: {fileID: -8821459275386248255, guid: 1d26eea5b7f35ff4e8aaacea09d0d1d3, type: 3}
+  chocolate: {fileID: 2239538939163743888, guid: cca32e4c9eb2cc744a1953818f4cfb08, type: 3}
+  storageOnly: {fileID: 6652650286327504482, guid: 273be46cf6c848646ab94f06bebc76ed, type: 3}
+  coverWithCond: {fileID: -7236936112784327037, guid: 3c8e1c28191b7c5489f69dedfd1ea543, type: 3}
+  adCovers:
+  - {fileID: 8178512612542718666, guid: 61f5acfeccdda7346b595f19fc9717ec, type: 3}
+  - {fileID: -2475116099748409572, guid: 822654a57c1c32c4eb6176deb6999bfa, type: 3}

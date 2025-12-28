@@ -1,0 +1,700 @@
+fileFormatVersion: 2
+guid: 45459fc3750595f4eb7384e0d44005be
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 363384d826ebd7b4985d58138e145872
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: pineapples
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 330
+      y: 125
+      width: 119
+      height: 104
+    spriteID: c9cfcd2eb8a79594a86cbd2dcaf2232a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 330, y: 125}
+    spritePosition: {x: 0, y: 172}
+  - name: mix fruits
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 330
+      y: 4
+      width: 111
+      height: 113
+    spriteID: 776df628a4ca71d4fb20ac9fb3eb0929
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 330, y: 4}
+    spritePosition: {x: 395, y: 178}
+  - name: starfruits
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 323
+      y: 283
+      width: 71
+      height: 147
+    spriteID: ab0f6cc0159e93544a60703a307e14d0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 323, y: 283}
+    spritePosition: {x: 387, y: 177}
+  - name: red apple
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 230
+      y: 283
+      width: 85
+      height: 145
+    spriteID: 0a56b2bdedd1f614e8383336ba6ccc0c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 230, y: 283}
+    spritePosition: {x: 44, y: 176}
+  - name: eyebrow 1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 457
+      y: 125
+      width: 36
+      height: 25
+    spriteID: 53c0ef5facf90784f8ed245a448eae05
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 457, y: 125}
+    spritePosition: {x: 193, y: 304}
+  - name: eyebrow 2
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 457
+      y: 158
+      width: 36
+      height: 25
+    spriteID: 890dfec14176f1841b702e838d061091
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 457, y: 158}
+    spritePosition: {x: 285, y: 304}
+  - name: eye 1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 284
+      y: 436
+      width: 29
+      height: 17
+    spriteID: d4e5b540b361dba4f8f7957d05a83a95
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 284, y: 436}
+    spritePosition: {x: 198, y: 278}
+  - name: eye 2
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 284
+      y: 461
+      width: 29
+      height: 17
+    spriteID: ac227db177fb0284fa1a617cf3a72c11
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 284, y: 461}
+    spritePosition: {x: 287, y: 278}
+  - name: nose
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 449
+      y: 98
+      width: 16
+      height: 10
+    spriteID: 324dc7814513d0e46a1118698619d11c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 449, y: 98}
+    spritePosition: {x: 249, y: 272}
+  - name: mouth
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 449
+      y: 58
+      width: 42
+      height: 32
+    spriteID: a13b5ec95fa06ef4cbb7a00872155425
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 449, y: 58}
+    spritePosition: {x: 236, y: 244}
+  - name: cheek 1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 230
+      y: 436
+      width: 46
+      height: 46
+    spriteID: f33f12cfe6c01e042b57102f6a4a1d1f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 230, y: 436}
+    spritePosition: {x: 169, y: 230}
+  - name: cheek 2
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 449
+      y: 4
+      width: 46
+      height: 46
+    spriteID: e634498b8f39ea440bf9d6101397e9d1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 449, y: 4}
+    spritePosition: {x: 299, y: 230}
+  - name: mouth barrier
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 323
+      y: 438
+      width: 64
+      height: 51
+    spriteID: a2c7e676113835241bfce7796539f0a3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 323, y: 438}
+    spritePosition: {x: 225, y: 238}
+  - name: head
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 318
+      height: 271
+    spriteID: 0c72a720ca086db46b3a10e2c849df10
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 98, y: 160}
+  - name: body
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 283
+      width: 218
+      height: 203
+    spriteID: 7d0cc8e16eafe3247a6f8a6eb4ea09d8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 283}
+    spritePosition: {x: 148, y: 0}
+  - name: arm 1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 402
+      y: 354
+      width: 99
+      height: 64
+    spriteID: e5459f7e9e8d06749b29a2cc98761144
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 402, y: 354}
+    spritePosition: {x: 105, y: 128}
+  - name: arm 2
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 402
+      y: 283
+      width: 103
+      height: 63
+    spriteID: 69d15eef2c6254a468e5e7ba468597b3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 402, y: 283}
+    spritePosition: {x: 306, y: 129}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings: []
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: pineapples
+    spriteName: pineapples
+    isGroup: 0
+    parentIndex: -1
+    spriteID: c9cfcd2eb8a79594a86cbd2dcaf2232a
+    layerID: 28
+    mosaicPosition: {x: 330, y: 125}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: mix fruits
+    spriteName: mix fruits
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 776df628a4ca71d4fb20ac9fb3eb0929
+    layerID: 26
+    mosaicPosition: {x: 330, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: starfruits
+    spriteName: starfruits
+    isGroup: 0
+    parentIndex: -1
+    spriteID: ab0f6cc0159e93544a60703a307e14d0
+    layerID: 24
+    mosaicPosition: {x: 323, y: 283}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: red apple
+    spriteName: red apple
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 0a56b2bdedd1f614e8383336ba6ccc0c
+    layerID: 22
+    mosaicPosition: {x: 230, y: 283}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: eyebrow 1
+    spriteName: eyebrow 1
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 53c0ef5facf90784f8ed245a448eae05
+    layerID: 20
+    mosaicPosition: {x: 457, y: 125}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: eyebrow 2
+    spriteName: eyebrow 2
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 890dfec14176f1841b702e838d061091
+    layerID: 19
+    mosaicPosition: {x: 457, y: 158}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: eye 1
+    spriteName: eye 1
+    isGroup: 0
+    parentIndex: -1
+    spriteID: d4e5b540b361dba4f8f7957d05a83a95
+    layerID: 18
+    mosaicPosition: {x: 284, y: 436}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: eye 2
+    spriteName: eye 2
+    isGroup: 0
+    parentIndex: -1
+    spriteID: ac227db177fb0284fa1a617cf3a72c11
+    layerID: 17
+    mosaicPosition: {x: 284, y: 461}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: nose
+    spriteName: nose
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 324dc7814513d0e46a1118698619d11c
+    layerID: 16
+    mosaicPosition: {x: 449, y: 98}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: mouth
+    spriteName: mouth
+    isGroup: 0
+    parentIndex: -1
+    spriteID: a13b5ec95fa06ef4cbb7a00872155425
+    layerID: 15
+    mosaicPosition: {x: 449, y: 58}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: cheek 1
+    spriteName: cheek 1
+    isGroup: 0
+    parentIndex: -1
+    spriteID: f33f12cfe6c01e042b57102f6a4a1d1f
+    layerID: 13
+    mosaicPosition: {x: 230, y: 436}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: cheek 2
+    spriteName: cheek 2
+    isGroup: 0
+    parentIndex: -1
+    spriteID: e634498b8f39ea440bf9d6101397e9d1
+    layerID: 12
+    mosaicPosition: {x: 449, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: mouth barrier
+    spriteName: mouth barrier
+    isGroup: 0
+    parentIndex: -1
+    spriteID: a2c7e676113835241bfce7796539f0a3
+    layerID: 11
+    mosaicPosition: {x: 323, y: 438}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: head
+    spriteName: head
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 0c72a720ca086db46b3a10e2c849df10
+    layerID: 10
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: body
+    spriteName: body
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 7d0cc8e16eafe3247a6f8a6eb4ea09d8
+    layerID: 8
+    mosaicPosition: {x: 4, y: 283}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: arm 1
+    spriteName: arm 1
+    isGroup: 0
+    parentIndex: -1
+    spriteID: e5459f7e9e8d06749b29a2cc98761144
+    layerID: 6
+    mosaicPosition: {x: 402, y: 354}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: arm 2
+    spriteName: arm 2
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 69d15eef2c6254a468e5e7ba468597b3
+    layerID: 4
+    mosaicPosition: {x: 402, y: 283}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []

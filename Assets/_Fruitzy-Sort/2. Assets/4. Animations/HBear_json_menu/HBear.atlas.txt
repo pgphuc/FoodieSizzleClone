@@ -1,0 +1,41 @@
+HBear.png
+size:500,500
+filter:Linear,Linear
+pma:true
+HBear/arm 1
+bounds:309,18,109,74
+HBear/arm 2
+bounds:423,386,113,73
+rotate:90
+HBear/body
+bounds:0,5,228,213
+HBear/cheek 1
+bounds:442,288,56,56
+HBear/cheek 2
+bounds:442,232,56,56
+HBear/eye 1
+bounds:430,135,39,27
+HBear/eye 2
+bounds:430,108,39,27
+HBear/eyebrow 1
+bounds:442,197,46,35
+HBear/eyebrow 2
+bounds:430,162,46,35
+HBear/head
+bounds:0,218,328,281
+HBear/mix fruits
+bounds:309,92,121,123
+HBear/mouth
+bounds:423,344,52,42
+HBear/mouth barrier
+bounds:228,0,74,61
+HBear/nose
+bounds:475,360,26,20
+rotate:90
+HBear/pineapples
+bounds:328,215,129,114
+rotate:90
+HBear/red apple
+bounds:328,344,95,155
+HBear/starfruits
+bounds:228,61,81,157

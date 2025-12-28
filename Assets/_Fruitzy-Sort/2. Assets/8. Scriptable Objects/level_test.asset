@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afa8b919147ba824fb7552a7930a2fda, type: 3}
+  m_Name: level_test
+  m_EditorClassIdentifier: Assembly-CSharp::LevelModel
+  id: 0
+  time: 0
+  numberOfCollectibleSet: 0
+  fruitData: []
+  trayData:
+  - trayType: 1
+    hasFruit: 1
+    waitingFruitSpawnRate:
+      spawn3Rate: 98
+      spawn2Rate: 1
+      spawn1Rate: 1
+      totalCheck: 100
+    numberOfDisplayedFruit: 3
+    hasPair: 1
+    collectible: 0
+  trayPosition: []
+  hasShipper: 1
+  shipperData:
+  - numberOfCollectedSetNeededToSpawn: 0
+    claimedFruit: 0
+    totalFruit: 0
+    time: 0
+  hasCoveredFruit: 1
+  numberOfCoveredFruit: 0
+  hasIceFruit: 1
+  iceData:
+    numberOfIcedFruit: 10
+    numberOfDisplayedIcedFruit: 0
+    numberOfWaitingDishBetweenIcedFruits: 0

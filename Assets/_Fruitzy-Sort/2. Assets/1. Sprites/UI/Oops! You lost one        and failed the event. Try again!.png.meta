@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 76174b3a07b7a6541b1199bcee9ee8e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7979053550352040084
+    second: Oops! You lost one        and failed the event. Try again!_0
+  - first:
+      213: 7468542168907366785
+    second: Oops! You lost one        and failed the event. Try again!_1
+  - first:
+      213: 1491127960406887835
+    second: Oops! You lost one        and failed the event. Try again!_2
+  - first:
+      213: -740649382125204524
+    second: Oops! You lost one        and failed the event. Try again!_3
+  - first:
+      213: 2236920109518014472
+    second: Oops! You lost one        and failed the event. Try again!_4
+  - first:
+      213: -8140469734234637578
+    second: Oops! You lost one        and failed the event. Try again!_5
+  - first:
+      213: -7131878950968867896
+    second: Oops! You lost one        and failed the event. Try again!_6
+  - first:
+      213: -5875041812242898528
+    second: Oops! You lost one        and failed the event. Try again!_7
+  - first:
+      213: -5964841011250613304
+    second: Oops! You lost one        and failed the event. Try again!_8
+  - first:
+      213: -3203256520032157793
+    second: Oops! You lost one        and failed the event. Try again!_9
+  - first:
+      213: -134098097610184675
+    second: Oops! You lost one        and failed the event. Try again!_10
+  - first:
+      213: -2594688467286259762
+    second: Oops! You lost one        and failed the event. Try again!_11
+  - first:
+      213: -3042273655146475119
+    second: Oops! You lost one        and failed the event. Try again!_12
+  - first:
+      213: 3515357546757185646
+    second: Oops! You lost one        and failed the event. Try again!_13
+  - first:
+      213: -3984344881731375563
+    second: Oops! You lost one        and failed the event. Try again!_14
+  - first:
+      213: 4594324474064064355
+    second: Oops! You lost one        and failed the event. Try again!_15
+  - first:
+      213: -8520628592408023797
+    second: Oops! You lost one        and failed the event. Try again!_16
+  - first:
+      213: -6630926223047253097
+    second: Oops! You lost one        and failed the event. Try again!_17
+  - first:
+      213: -8948519184482227169
+    second: Oops! You lost one        and failed the event. Try again!_18
+  - first:
+      213: -8112274814255546150
+    second: Oops! You lost one        and failed the event. Try again!_19
+  - first:
+      213: 5218524525247860105
+    second: Oops! You lost one        and failed the event. Try again!_20
+  - first:
+      213: -8114154670518910173
+    second: Oops! You lost one        and failed the event. Try again!_21
+  - first:
+      213: 961542336423991467
+    second: Oops! You lost one        and failed the event. Try again!_22
+  - first:
+      213: -8327041750375452363
+    second: Oops! You lost one        and failed the event. Try again!_23
+  - first:
+      213: -4666961178217189613
+    second: Oops! You lost one        and failed the event. Try again!_24
+  - first:
+      213: 6764242121174040292
+    second: Oops! You lost one        and failed the event. Try again!_25
+  - first:
+      213: -6453170010828637733
+    second: Oops! You lost one        and failed the event. Try again!_26
+  - first:
+      213: -5446919818067010499
+    second: Oops! You lost one        and failed the event. Try again!_27
+  - first:
+      213: 8667340528684802796
+    second: Oops! You lost one        and failed the event. Try again!_28
+  - first:
+      213: 685624963591751582
+    second: Oops! You lost one        and failed the event. Try again!_29
+  - first:
+      213: -7341993640337132913
+    second: Oops! You lost one        and failed the event. Try again!_30
+  - first:
+      213: -4013611354190947580
+    second: Oops! You lost one        and failed the event. Try again!_31
+  - first:
+      213: -4303362612324838767
+    second: Oops! You lost one        and failed the event. Try again!_32
+  - first:
+      213: 2681324139812310087
+    second: Oops! You lost one        and failed the event. Try again!_33
+  - first:
+      213: -1233292992188305916
+    second: Oops! You lost one        and failed the event. Try again!_34
+  - first:
+      213: -2775207359291977922
+    second: Oops! You lost one        and failed the event. Try again!_35
+  - first:
+      213: -5956890298724205356
+    second: Oops! You lost one        and failed the event. Try again!_36
+  - first:
+      213: 7285937548146740943
+    second: Oops! You lost one        and failed the event. Try again!_37
+  - first:
+      213: -6243681934056563402
+    second: Oops! You lost one        and failed the event. Try again!_38
+  - first:
+      213: 5536392534692248629
+    second: Oops! You lost one        and failed the event. Try again!_39
+  - first:
+      213: -9077525298772383848
+    second: Oops! You lost one        and failed the event. Try again!_40
+  - first:
+      213: -3303253432130815020
+    second: Oops! You lost one        and failed the event. Try again!_41
+  - first:
+      213: -1592834877103585422
+    second: Oops! You lost one        and failed the event. Try again!_42
+  - first:
+      213: 7019493893551988462
+    second: Oops! You lost one        and failed the event. Try again!_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 42
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f727f1215b44190800000000000000
+      internalID: -7979053550352040084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 42
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181cfb7588795a760800000000000000
+      internalID: 7468542168907366785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 37
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d84bacafc81b410800000000000000
+      internalID: 1491127960406887835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 42
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db8053af4fa8b5f0800000000000000
+      internalID: -740649382125204524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_4
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 42
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808cfb6ecf22b0f10800000000000000
+      internalID: 2236920109518014472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_5
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 42
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa302228ed370f80800000000000000
+      internalID: -8140469734234637578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_6
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 42
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c34a6261e9760d90800000000000000
+      internalID: -7131878950968867896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_7
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 42
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1e1bc5998a77ea0800000000000000
+      internalID: -5875041812242898528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_8
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 42
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3b9be04b0a83da0800000000000000
+      internalID: -5964841011250613304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_9
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f7707aa2fbb83d0800000000000000
+      internalID: -3203256520032157793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_10
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 42
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18a3ee9d76932ef0800000000000000
+      internalID: -134098097610184675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_11
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 42
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec789941690ddfbd0800000000000000
+      internalID: -2594688467286259762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_12
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1911773ba3ca7c5d0800000000000000
+      internalID: -3042273655146475119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_13
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 42
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6063f8401f09c030800000000000000
+      internalID: 3515357546757185646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_14
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 42
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e61c5a073c4b8c0800000000000000
+      internalID: -3984344881731375563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fc87374c152cf30800000000000000
+      internalID: 4594324474064064355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_16
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dab7e7075a0c980800000000000000
+      internalID: -8520628592408023797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_17
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 6
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79322777bb73af3a0800000000000000
+      internalID: -6630926223047253097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_18
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 6
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c2b27863970d380800000000000000
+      internalID: -8948519184482227169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_19
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad043ff79096b6f80800000000000000
+      internalID: -8112274814255546150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_20
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d0013286ceb6840800000000000000
+      internalID: 5218524525247860105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_21
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 6
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323c42b515bb46f80800000000000000
+      internalID: -8114154670518910173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_22
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 6
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba81d0719a5185d00800000000000000
+      internalID: 961542336423991467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_23
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531360785a7607c80800000000000000
+      internalID: -8327041750375452363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_24
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 6
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f63d7f88f9b3fb0800000000000000
+      internalID: -4666961178217189613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 6
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee3057ee5a6fdd50800000000000000
+      internalID: 6764242121174040292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_26
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 6
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9fa55c01cb176a0800000000000000
+      internalID: -6453170010828637733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c9414d847a864b0800000000000000
+      internalID: -5446919818067010499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_28
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2aa9f0a44984870800000000000000
+      internalID: 8667340528684802796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_29
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97c6049544d38900800000000000000
+      internalID: 685624963591751582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_30
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8237840faffb1a90800000000000000
+      internalID: -7341993640337132913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_31
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 6
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b59f60db9cc48c0800000000000000
+      internalID: -4013611354190947580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_32
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 6
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1925ea811826744c0800000000000000
+      internalID: -4303362612324838767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_33
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 6
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c4131591af53520800000000000000
+      internalID: 2681324139812310087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_34
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 6
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e23a0de8672eee0800000000000000
+      internalID: -1233292992188305916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_35
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f0a534c9b7c79d0800000000000000
+      internalID: -2775207359291977922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_36
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcb29295dfd45da0800000000000000
+      internalID: -5956890298724205356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_37
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 0
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce87f4f899dc1560800000000000000
+      internalID: 7285937548146740943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_38
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 6
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dd8068c5cf959a0800000000000000
+      internalID: -6243681934056563402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_39
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cb47f5da735dc40800000000000000
+      internalID: 5536392534692248629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_40
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 6
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897ec07e5d6260280800000000000000
+      internalID: -9077525298772383848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_41
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 6
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbb0ce318c7822d0800000000000000
+      internalID: -3303253432130815020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_42
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 6
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27743645e1d15e9e0800000000000000
+      internalID: -1592834877103585422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oops! You lost one        and failed the event. Try again!_43
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 7
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee903c51804a6160800000000000000
+      internalID: 7019493893551988462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Oops! You lost one        and failed the event. Try again!_0: -7979053550352040084
+      Oops! You lost one        and failed the event. Try again!_1: 7468542168907366785
+      Oops! You lost one        and failed the event. Try again!_10: -134098097610184675
+      Oops! You lost one        and failed the event. Try again!_11: -2594688467286259762
+      Oops! You lost one        and failed the event. Try again!_12: -3042273655146475119
+      Oops! You lost one        and failed the event. Try again!_13: 3515357546757185646
+      Oops! You lost one        and failed the event. Try again!_14: -3984344881731375563
+      Oops! You lost one        and failed the event. Try again!_15: 4594324474064064355
+      Oops! You lost one        and failed the event. Try again!_16: -8520628592408023797
+      Oops! You lost one        and failed the event. Try again!_17: -6630926223047253097
+      Oops! You lost one        and failed the event. Try again!_18: -8948519184482227169
+      Oops! You lost one        and failed the event. Try again!_19: -8112274814255546150
+      Oops! You lost one        and failed the event. Try again!_2: 1491127960406887835
+      Oops! You lost one        and failed the event. Try again!_20: 5218524525247860105
+      Oops! You lost one        and failed the event. Try again!_21: -8114154670518910173
+      Oops! You lost one        and failed the event. Try again!_22: 961542336423991467
+      Oops! You lost one        and failed the event. Try again!_23: -8327041750375452363
+      Oops! You lost one        and failed the event. Try again!_24: -4666961178217189613
+      Oops! You lost one        and failed the event. Try again!_25: 6764242121174040292
+      Oops! You lost one        and failed the event. Try again!_26: -6453170010828637733
+      Oops! You lost one        and failed the event. Try again!_27: -5446919818067010499
+      Oops! You lost one        and failed the event. Try again!_28: 8667340528684802796
+      Oops! You lost one        and failed the event. Try again!_29: 685624963591751582
+      Oops! You lost one        and failed the event. Try again!_3: -740649382125204524
+      Oops! You lost one        and failed the event. Try again!_30: -7341993640337132913
+      Oops! You lost one        and failed the event. Try again!_31: -4013611354190947580
+      Oops! You lost one        and failed the event. Try again!_32: -4303362612324838767
+      Oops! You lost one        and failed the event. Try again!_33: 2681324139812310087
+      Oops! You lost one        and failed the event. Try again!_34: -1233292992188305916
+      Oops! You lost one        and failed the event. Try again!_35: -2775207359291977922
+      Oops! You lost one        and failed the event. Try again!_36: -5956890298724205356
+      Oops! You lost one        and failed the event. Try again!_37: 7285937548146740943
+      Oops! You lost one        and failed the event. Try again!_38: -6243681934056563402
+      Oops! You lost one        and failed the event. Try again!_39: 5536392534692248629
+      Oops! You lost one        and failed the event. Try again!_4: 2236920109518014472
+      Oops! You lost one        and failed the event. Try again!_40: -9077525298772383848
+      Oops! You lost one        and failed the event. Try again!_41: -3303253432130815020
+      Oops! You lost one        and failed the event. Try again!_42: -1592834877103585422
+      Oops! You lost one        and failed the event. Try again!_43: 7019493893551988462
+      Oops! You lost one        and failed the event. Try again!_5: -8140469734234637578
+      Oops! You lost one        and failed the event. Try again!_6: -7131878950968867896
+      Oops! You lost one        and failed the event. Try again!_7: -5875041812242898528
+      Oops! You lost one        and failed the event. Try again!_8: -5964841011250613304
+      Oops! You lost one        and failed the event. Try again!_9: -3203256520032157793
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

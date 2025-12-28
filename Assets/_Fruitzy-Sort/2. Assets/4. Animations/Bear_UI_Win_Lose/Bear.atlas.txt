@@ -1,0 +1,62 @@
+Bear.png
+size:976,976
+filter:Linear,Linear
+pma:true
+LB/eyebrow_L
+bounds:533,89,194,72
+rotate:90
+LB/eyes_L
+bounds:605,220,193,71
+LB/mix fruits_L
+bounds:605,291,140,223
+rotate:90
+LB/mouth 1
+bounds:75,0,21,46
+LB/mouth_L
+bounds:928,198,84,48
+rotate:90
+LB/small effect 1
+bounds:533,0,40,89
+LB/small effect 2
+bounds:0,13,33,75
+rotate:90
+LB/swirl 1
+bounds:817,634,127,118
+LB/swirl 2
+bounds:817,516,127,118
+LB/swirl 3
+bounds:828,282,129,108
+LB/tear
+bounds:717,4,49,41
+WB/apron
+bounds:0,46,429,237
+WB/arm 1
+bounds:798,177,130,105
+WB/arm 2
+bounds:828,390,114,126
+WB/body
+bounds:0,283,605,693
+WB/cash
+bounds:796,62,115,120
+rotate:90
+WB/cheeks
+bounds:429,0,283,104
+rotate:90
+WB/eye_W
+bounds:605,100,191,53
+WB/eyebrow_W
+bounds:605,153,189,67
+WB/hat
+bounds:605,601,375,212
+rotate:90
+WB/mix fruits
+bounds:817,752,150,224
+WB/mouth barrier
+bounds:605,5,112,95
+WB/mouth_W
+bounds:717,45,79,55
+WB/nose
+bounds:573,47,42,31
+rotate:90
+WB/peaches
+bounds:605,431,206,170

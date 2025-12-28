@@ -1,0 +1,1 @@
+{"heart":5,"lastHeartUpdatedTime":1766896438,"coin":5020,"removeAds":false,"currentLevel":1,"levelDifficulty":1,"musicOn":true,"soundOn":true,"vibrationOn":true,"storageCount":12,"shuffleCount":19,"targetCount":18,"breakerCount":17}

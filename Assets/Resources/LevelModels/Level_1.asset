@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afa8b919147ba824fb7552a7930a2fda, type: 3}
+  m_Name: Level_1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelModelSO
+  id: 1
+  levelDifficulty: 1
+  time: 360
+  numberOfCollectibleSet: 30
+  waitingPairRate: 80
+  fruitData:
+  - {fileID: 11400000, guid: ce7b938b3726dec4d96ff45c5427f619, type: 2}
+  - {fileID: 11400000, guid: de37aab0d2615c0439616965fed298d5, type: 2}
+  - {fileID: 11400000, guid: 81c04a9e2f428d84a9cd106efa6956b0, type: 2}
+  - {fileID: 11400000, guid: 0b2b0310544122149bb479a0a3102ce4, type: 2}
+  - {fileID: 11400000, guid: 649cde03ef15e5743b6b53d8bda68253, type: 2}
+  - {fileID: 11400000, guid: e9f6ee196b477a245a48d988a32d964f, type: 2}
+  - {fileID: 11400000, guid: 6160e9380de107941b397b7559b52369, type: 2}
+  - {fileID: 11400000, guid: 544a674bae3c4dc4891362051a653660, type: 2}
+  - {fileID: 11400000, guid: 53fb263c20a20c7498bb86ce6deefd4f, type: 2}
+  - {fileID: 11400000, guid: f93e49652480912408c9ca86a8ae8220, type: 2}
+  - {fileID: 11400000, guid: 6dc705f1fd5d05344b32e5810b325789, type: 2}
+  - {fileID: 11400000, guid: 953102525fd0eba48acc5f60f23bc96a, type: 2}
+  - {fileID: 11400000, guid: 0c7fbc83baf5c1642a2bd46735ad82da, type: 2}
+  - {fileID: 11400000, guid: fccc5c79fff551f4a8a956d64652a465, type: 2}
+  - {fileID: 11400000, guid: 053a8bb5389c95047abdd094a087ff6c, type: 2}
+  trayData:
+  - {fileID: 11400000, guid: 76769910f5101d348a6d589b7615c440, type: 2}
+  - {fileID: 11400000, guid: 7d205fb80a958cb4a855256a02f3af64, type: 2}
+  - {fileID: 11400000, guid: 99778f792a118564b9638c6e4118cb5d, type: 2}
+  - {fileID: 11400000, guid: 7d205fb80a958cb4a855256a02f3af64, type: 2}
+  - {fileID: 11400000, guid: 0808184e739dbf048930093622e465ae, type: 2}
+  - {fileID: 11400000, guid: 0808184e739dbf048930093622e465ae, type: 2}
+  - {fileID: 11400000, guid: c3d314435d713b345ae31e2cc319fb08, type: 2}
+  - {fileID: 11400000, guid: 71347f12e41af0f46ba5ffcec0c96b3d, type: 2}
+  - {fileID: 11400000, guid: 950cfa8ddf5298446a75eafcc6b4b0c1, type: 2}
+  traySprite: {fileID: 11400000, guid: 2a95aa355d3c709489b5c7b803aaec83, type: 2}
+  trayPosition:
+  - x: 1.77
+    y: 1.83
+  - x: 0
+    y: 1.83
+  - x: -1.77
+    y: 1.83
+  - x: 0
+    y: -0.1
+  - x: -1.77
+    y: -0.1
+  - x: 1.77
+    y: -0.1
+  - x: 1.77
+    y: -2.01
+  - x: 0
+    y: -2.01
+  - x: -1.77
+    y: -2.01
+  waitingFruitSpawnRate: {fileID: 11400000, guid: ce823a3d73d8f4d48804878d017930cc, type: 2}
+  hasOrder: 1
+  orderSpawnRate: 030000000500000008000000
+  orderData:
+  - {fileID: 11400000, guid: f54830b5364cf3c4da83579ebbb48877, type: 2}
+  - {fileID: 11400000, guid: f6bf90d659951bb4a969f37b4e1cd02d, type: 2}
+  - {fileID: 11400000, guid: ce8212583909adb4ca577f5f549ccecc, type: 2}
+  hasCoveredFruit: 1
+  coverData:
+    totalCoverFruit: 15
+    coverPairRate: 13
+  hasIceFruit: 1
+  iceData:
+    iceDisplayOnStart: 1
+    iceHidden: 5
+    icePairRate: 10

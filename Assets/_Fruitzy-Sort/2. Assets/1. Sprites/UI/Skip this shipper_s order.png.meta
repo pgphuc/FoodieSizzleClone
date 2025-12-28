@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 055c6956ad03d1143b4e621398b0e736
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7228389142852695620
+    second: Skip this shipper_s order_0
+  - first:
+      213: -4520346627677436292
+    second: Skip this shipper_s order_1
+  - first:
+      213: -7570790192424804144
+    second: Skip this shipper_s order_2
+  - first:
+      213: 2696991774160817886
+    second: Skip this shipper_s order_3
+  - first:
+      213: 7011743955203884159
+    second: Skip this shipper_s order_4
+  - first:
+      213: 2078508211925526960
+    second: Skip this shipper_s order_5
+  - first:
+      213: 8261976572827508727
+    second: Skip this shipper_s order_6
+  - first:
+      213: 1272208195444496132
+    second: Skip this shipper_s order_7
+  - first:
+      213: 1911781058871686754
+    second: Skip this shipper_s order_8
+  - first:
+      213: 1496472602928664958
+    second: Skip this shipper_s order_9
+  - first:
+      213: 8034979672017765166
+    second: Skip this shipper_s order_10
+  - first:
+      213: -1066062847655239043
+    second: Skip this shipper_s order_11
+  - first:
+      213: -7603392019447277935
+    second: Skip this shipper_s order_12
+  - first:
+      213: -4965862027165953935
+    second: Skip this shipper_s order_13
+  - first:
+      213: -6298280312346790660
+    second: Skip this shipper_s order_14
+  - first:
+      213: -4376550318590700244
+    second: Skip this shipper_s order_15
+  - first:
+      213: 3771138404479963599
+    second: Skip this shipper_s order_16
+  - first:
+      213: -4852308214317810739
+    second: Skip this shipper_s order_17
+  - first:
+      213: 5194813562056572715
+    second: Skip this shipper_s order_18
+  - first:
+      213: -672997195463132515
+    second: Skip this shipper_s order_19
+  - first:
+      213: -4148562864936121259
+    second: Skip this shipper_s order_20
+  - first:
+      213: 3689265802686002855
+    second: Skip this shipper_s order_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skip this shipper_s order_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4467606b0a5605460800000000000000
+      internalID: 7228389142852695620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_1
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 6
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76c6a321b08441c0800000000000000
+      internalID: -4520346627677436292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_2
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d022878e662fe690800000000000000
+      internalID: -7570790192424804144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_3
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 5
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede8105bab3ad6520800000000000000
+      internalID: 2696991774160817886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_4
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f748be93af7be4160800000000000000
+      internalID: 7011743955203884159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_5
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 6
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9ad82d43858dc10800000000000000
+      internalID: 2078508211925526960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_6
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 5
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff9bfd4bef68a270800000000000000
+      internalID: 8261976572827508727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_7
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4075fc10d9ac7a110800000000000000
+      internalID: 1272208195444496132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_8
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 5
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266fd567eb2088a10800000000000000
+      internalID: 1911781058871686754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_9
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 6
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71daa957e984c410800000000000000
+      internalID: 1496472602928664958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_10
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 6
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e238a18c07bf18f60800000000000000
+      internalID: 8034979672017765166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_11
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 5
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72a4410d759431f0800000000000000
+      internalID: -1066062847655239043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_12
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1961ec82e335b7690800000000000000
+      internalID: -7603392019447277935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_13
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 5
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1701c2bebc6b51bb0800000000000000
+      internalID: -4965862027165953935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_14
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4bbb6fc630898a0800000000000000
+      internalID: -6298280312346790660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2557c65cae5343c0800000000000000
+      internalID: -4376550318590700244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_16
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 6
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc19cd50666c55430800000000000000
+      internalID: 3771138404479963599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_17
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 6
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb70e0436329acb0800000000000000
+      internalID: -4852308214317810739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_18
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 6
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f73c0596fa71840800000000000000
+      internalID: 5194813562056572715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_19
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 5
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9af59dcd9809a6f0800000000000000
+      internalID: -672997195463132515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_20
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 5
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c0b1bed085d66c0800000000000000
+      internalID: -4148562864936121259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skip this shipper_s order_21
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 6
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6781373b7e23330800000000000000
+      internalID: 3689265802686002855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skip this shipper_s order_0: 7228389142852695620
+      Skip this shipper_s order_1: -4520346627677436292
+      Skip this shipper_s order_10: 8034979672017765166
+      Skip this shipper_s order_11: -1066062847655239043
+      Skip this shipper_s order_12: -7603392019447277935
+      Skip this shipper_s order_13: -4965862027165953935
+      Skip this shipper_s order_14: -6298280312346790660
+      Skip this shipper_s order_15: -4376550318590700244
+      Skip this shipper_s order_16: 3771138404479963599
+      Skip this shipper_s order_17: -4852308214317810739
+      Skip this shipper_s order_18: 5194813562056572715
+      Skip this shipper_s order_19: -672997195463132515
+      Skip this shipper_s order_2: -7570790192424804144
+      Skip this shipper_s order_20: -4148562864936121259
+      Skip this shipper_s order_21: 3689265802686002855
+      Skip this shipper_s order_3: 2696991774160817886
+      Skip this shipper_s order_4: 7011743955203884159
+      Skip this shipper_s order_5: 2078508211925526960
+      Skip this shipper_s order_6: 8261976572827508727
+      Skip this shipper_s order_7: 1272208195444496132
+      Skip this shipper_s order_8: 1911781058871686754
+      Skip this shipper_s order_9: 1496472602928664958
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 6d3f17a927f47764c9fadb86d458eed7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3902487651199350435
+    second: You ran out of time! Skip order__0
+  - first:
+      213: -8314079912675200742
+    second: You ran out of time! Skip order__1
+  - first:
+      213: 3726757263960557282
+    second: You ran out of time! Skip order__2
+  - first:
+      213: 3175892488510502549
+    second: You ran out of time! Skip order__3
+  - first:
+      213: -4217811193681369755
+    second: You ran out of time! Skip order__4
+  - first:
+      213: -3302450548426611707
+    second: You ran out of time! Skip order__5
+  - first:
+      213: -7658439056355377153
+    second: You ran out of time! Skip order__6
+  - first:
+      213: 536649558062947655
+    second: You ran out of time! Skip order__7
+  - first:
+      213: -4053852009116614904
+    second: You ran out of time! Skip order__8
+  - first:
+      213: 4858874206504598000
+    second: You ran out of time! Skip order__9
+  - first:
+      213: -3979082821010266232
+    second: You ran out of time! Skip order__10
+  - first:
+      213: 1714778956055580853
+    second: You ran out of time! Skip order__11
+  - first:
+      213: 8498257574957752124
+    second: You ran out of time! Skip order__12
+  - first:
+      213: -8566210938089926341
+    second: You ran out of time! Skip order__13
+  - first:
+      213: 7659265971987072847
+    second: You ran out of time! Skip order__14
+  - first:
+      213: -7285559603287246021
+    second: You ran out of time! Skip order__15
+  - first:
+      213: -7249188378850863908
+    second: You ran out of time! Skip order__16
+  - first:
+      213: -6925322093097831433
+    second: You ran out of time! Skip order__17
+  - first:
+      213: 885974119531006761
+    second: You ran out of time! Skip order__18
+  - first:
+      213: -8358407060166788988
+    second: You ran out of time! Skip order__19
+  - first:
+      213: 2052753054901882496
+    second: You ran out of time! Skip order__20
+  - first:
+      213: 6788443693975913392
+    second: You ran out of time! Skip order__21
+  - first:
+      213: -7692931403579332496
+    second: You ran out of time! Skip order__22
+  - first:
+      213: 8537791448134147379
+    second: You ran out of time! Skip order__23
+  - first:
+      213: 5270030985433929845
+    second: You ran out of time! Skip order__24
+  - first:
+      213: -7749595136606200933
+    second: You ran out of time! Skip order__25
+  - first:
+      213: 4351660272596375552
+    second: You ran out of time! Skip order__26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d590ae1582497d9c0800000000000000
+      internalID: -3902487651199350435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 6
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11b8ca8e547e9c80800000000000000
+      internalID: -8314079912675200742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 6
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6c9728cf918b330800000000000000
+      internalID: 3726757263960557282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__3
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 6
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596ff764469031c20800000000000000
+      internalID: 3175892488510502549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 5
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565a4f6f0135775c0800000000000000
+      internalID: -4217811193681369755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__5
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 6
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504ecbc29b65b22d0800000000000000
+      internalID: -3302450548426611707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__6
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 6
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffb5ff1142c7b590800000000000000
+      internalID: -7658439056355377153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__7
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 6
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d56350eef827700800000000000000
+      internalID: 536649558062947655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__8
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 6
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fb9907313ddb7c0800000000000000
+      internalID: -4053852009116614904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__9
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 6
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9b30fe8503e6340800000000000000
+      internalID: 4858874206504598000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__10
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 5
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887e2d1a14577c8c0800000000000000
+      internalID: -3979082821010266232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__11
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 6
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b01200106e1cc710800000000000000
+      internalID: 1714778956055580853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__12
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f112d1d30efe570800000000000000
+      internalID: 8498257574957752124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__13
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 5
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31951c9984be1980800000000000000
+      internalID: -8566210938089926341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__14
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 6
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47c68c22dd2b4a60800000000000000
+      internalID: 7659265971987072847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__15
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 5
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bb020342e74ea90800000000000000
+      internalID: -7285559603287246021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__16
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 5
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd454b8c395b56b90800000000000000
+      internalID: -7249188378850863908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__17
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 5
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f33dbd8f3054ef90800000000000000
+      internalID: -6925322093097831433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__18
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 6
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bc5d284cc9b4c00800000000000000
+      internalID: 885974119531006761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__19
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48834a24019f00c80800000000000000
+      internalID: -8358407060166788988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__20
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 5
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e46090708dc7c10800000000000000
+      internalID: 2052753054901882496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__21
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3cc2da295653e50800000000000000
+      internalID: 6788443693975913392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__22
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 6
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078e438b5a73d3590800000000000000
+      internalID: -7692931403579332496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__23
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 6
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d576046145c7670800000000000000
+      internalID: 8537791448134147379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__24
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 5
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578571a6249e22940800000000000000
+      internalID: 5270030985433929845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__25
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 5
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b1e794848e37490800000000000000
+      internalID: -7749595136606200933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You ran out of time! Skip order__26
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 6
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008594b36f3346c30800000000000000
+      internalID: 4351660272596375552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      You ran out of time! Skip order__0: -3902487651199350435
+      You ran out of time! Skip order__1: -8314079912675200742
+      You ran out of time! Skip order__10: -3979082821010266232
+      You ran out of time! Skip order__11: 1714778956055580853
+      You ran out of time! Skip order__12: 8498257574957752124
+      You ran out of time! Skip order__13: -8566210938089926341
+      You ran out of time! Skip order__14: 7659265971987072847
+      You ran out of time! Skip order__15: -7285559603287246021
+      You ran out of time! Skip order__16: -7249188378850863908
+      You ran out of time! Skip order__17: -6925322093097831433
+      You ran out of time! Skip order__18: 885974119531006761
+      You ran out of time! Skip order__19: -8358407060166788988
+      You ran out of time! Skip order__2: 3726757263960557282
+      You ran out of time! Skip order__20: 2052753054901882496
+      You ran out of time! Skip order__21: 6788443693975913392
+      You ran out of time! Skip order__22: -7692931403579332496
+      You ran out of time! Skip order__23: 8537791448134147379
+      You ran out of time! Skip order__24: 5270030985433929845
+      You ran out of time! Skip order__25: -7749595136606200933
+      You ran out of time! Skip order__26: 4351660272596375552
+      You ran out of time! Skip order__3: 3175892488510502549
+      You ran out of time! Skip order__4: -4217811193681369755
+      You ran out of time! Skip order__5: -3302450548426611707
+      You ran out of time! Skip order__6: -7658439056355377153
+      You ran out of time! Skip order__7: 536649558062947655
+      You ran out of time! Skip order__8: -4053852009116614904
+      You ran out of time! Skip order__9: 4858874206504598000
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
